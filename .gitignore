@@ -1,0 +1,8 @@
+.DS_Store
+*.profraw
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+chatgpt.com_*.proxymanlogv2
+failed.proxymanlogv2
